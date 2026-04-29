@@ -1,0 +1,64 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.0
+2 info using node@v22.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\user\Documents\Codex\2026-04-25\build-a-complete-full-stack-advanced\frontend\.npmrc
+5 silly config load:file:C:\Users\user\.npmrc
+6 silly config load:file:C:\Users\user\Documents\Codex\2026-04-25\build-a-complete-full-stack-advanced\frontend\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--prefix" "frontend" "--cache" ".\\.npm-cache" "--ignore-scripts" "--package-lock-only"
+9 verbose logfile logs-max:10 dir:C:\Users\user\Documents\Codex\2026-04-25\build-a-complete-full-stack-advanced\.npm-cache\_logs\2026-04-26T03_21_17_995Z-
+10 verbose logfile C:\Users\user\Documents\Codex\2026-04-25\build-a-complete-full-stack-advanced\.npm-cache\_logs\2026-04-26T03_21_17_995Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest jspdf@^2.5.2
+15 silly packumentCache full:https://registry.npmjs.org/jspdf cache-miss
+16 http fetch GET https://registry.npmjs.org/jspdf attempt 1 failed with EACCES
+17 http fetch GET https://registry.npmjs.org/jspdf attempt 2 failed with EACCES
+18 http fetch GET https://registry.npmjs.org/jspdf attempt 3 failed with EACCES
+19 silly placeDep ROOT advanced-hospital-management-system@1.0.0 REPLACE for: hospital-management-frontend@1.0.0 want: file:..
+20 silly placeDep ROOT jspdf@ OK for: hospital-management-frontend@1.0.0 want: ^2.5.2
+21 verbose type system
+22 verbose stack FetchError: request to https://registry.npmjs.org/jspdf failed, reason: connect EACCES 2606:4700:9ae3:81e0:d4dd:db3:6810:22:443
+22 verbose stack     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+22 verbose stack     at ClientRequest.emit (node:events:524:28)
+22 verbose stack     at emitErrorEvent (node:_http_client:104:11)
+22 verbose stack     at _destroy (node:_http_client:892:9)
+22 verbose stack     at onSocketNT (node:_http_client:912:5)
+22 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+23 error code EACCES
+24 error syscall connect
+25 error errno EACCES
+26 error FetchError: request to https://registry.npmjs.org/jspdf failed, reason: connect EACCES 2606:4700:9ae3:81e0:d4dd:db3:6810:22:443
+26 error     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+26 error     at ClientRequest.emit (node:events:524:28)
+26 error     at emitErrorEvent (node:_http_client:104:11)
+26 error     at _destroy (node:_http_client:892:9)
+26 error     at onSocketNT (node:_http_client:912:5)
+26 error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+26 error   code: 'EACCES',
+26 error   errno: 'EACCES',
+26 error   syscall: 'connect',
+26 error   address: '2606:4700:9ae3:81e0:d4dd:db3:6810:22',
+26 error   port: 443,
+26 error   type: 'system',
+26 error   requiredBy: '.'
+26 error }
+27 error
+27 error The operation was rejected by your operating system.
+27 error It's possible that the file was already in use (by a text editor or antivirus),
+27 error or that you lack permissions to access it.
+27 error
+27 error If you believe this might be a permissions issue, please double-check the
+27 error permissions of the file and its containing directories, or try running
+27 error the command again as root/Administrator.
+28 silly unfinished npm timer reify 1777173679950
+29 silly unfinished npm timer reify:loadTrees 1777173679950
+30 verbose cwd C:\Users\user\Documents\Codex\2026-04-25\build-a-complete-full-stack-advanced
+31 verbose os Windows_NT 10.0.26200
+32 verbose node v22.12.0
+33 verbose npm  v10.9.0
+34 verbose exit 1
+35 verbose code 1
+36 error A complete log of this run can be found in: C:\Users\user\Documents\Codex\2026-04-25\build-a-complete-full-stack-advanced\.npm-cache\_logs\2026-04-26T03_21_17_995Z-debug-0.log
